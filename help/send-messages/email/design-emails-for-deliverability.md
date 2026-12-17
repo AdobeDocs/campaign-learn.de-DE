@@ -35,7 +35,7 @@ ht-degree: 91%
 
 Erfahren Sie, wie Sie Best Practices für die Optimierung der Zustellbarkeit auf Ihre E-Mail-Sendungen anwenden.
 
->[!VIDEO](https://video.tv.adobe.com/v/333471?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3452012?captions=ger&quality=12&learn=on){transcript=true}
 
 ## Zusätzliche Ressourcen
 

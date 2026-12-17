@@ -70,7 +70,7 @@ Erfahren Sie mehr über das allgemeine Berechtigungsmodell: Benutzende, Benutzer
    * Erstellen von Benutzergruppen und Zuweisen spezifischer Berechtigungen
    * Zuordnen von Produktprofilen ⇄ Benutzergruppen
 
->[!VIDEO](https://video.tv.adobe.com/v/3438198/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3505217/?captions=ger&learn=on)
 
 Eine ausführliche Schritt-für-Schritt-Anleitung finden Sie in der [Produktdokumentation](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}.
 
@@ -90,7 +90,7 @@ Eine ausführliche Schritt-für-Schritt-Anleitung finden Sie in der [Produktdoku
 
 Erfahren Sie, was Zielgruppendimensionen und Arbeitstabellen sind und wie Adobe Campaign Daten aus verschiedenen Datenquellen verwaltet.
 
->[!VIDEO](https://video.tv.adobe.com/v/339992?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3452603?captions=ger&quality=12&learn=on){transcript=true}
 
 
 ### Erstellen und Erweitern eines Schemas
