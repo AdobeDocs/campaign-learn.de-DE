@@ -1,5 +1,5 @@
 ---
-title: Zielgruppenprofile in einem Workflow
+title: Auswählen von Profilen in einem Workflow
 description: Machen Sie sich mit der Verwendung von Kampagnen-Workflows vertraut und erfahren Sie, wie Sie einen Workflow erstellen und Filterbedingungen verwenden, um Profile in einem Workflow auszuwählen.
 feauture: Profiles
 jira: KT-7842
@@ -29,16 +29,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '84'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # Zielgruppenprofile in einem Workflow
 
 Machen Sie sich mit der Verwendung von Kampagnen-Workflows vertraut und erfahren Sie, wie Sie einen Workflow erstellen und Filterbedingungen verwenden, um Profile in einem Workflow auszuwählen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453585?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334300?quality=12&learn=on){transcript=true}
 
 ## Nächste verfügbare Tutorials
 

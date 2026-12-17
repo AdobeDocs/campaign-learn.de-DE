@@ -1,5 +1,5 @@
 ---
-title: Erstellen und Verwalten von Profilen
+title: Profile erstellen und verwalten
 description: Erfahren Sie, wie Sie Profildaten aufrufen, Profile erstellen sowie erstellte Inhalte sortieren und filtern können, um vereinfachte Funktionalität zu erhalten. Außerdem lernen Sie, wie Sie die Datenschutz-Grundverordnung (DSGVO) und den California Consumer Privacy Act (CCPA) einhalten können.
 feature: Profiles
 jira: KT-7843
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '87'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # Erstellen und Verwalten von Profilen
 
@@ -44,4 +44,4 @@ Erläuterung des Konzepts von Profilen. Erfahren Sie, wie Sie auf Profildaten zu
 
 In diesem Video wird auch die Einhaltung der Datenschutz-Grundverordnung (DSGVO) und des California Consumer Privacy Act (CCPA) durch Adobe Campaign erläutert.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452100?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334111?quality=12&learn=on){transcript=true}

@@ -1,5 +1,5 @@
 ---
-title: Konfigurieren und Versenden von Push-Benachrichtigungen
+title: Konfigurieren und Senden von Push-Benachrichtigungen
 description: Erfahren Sie, wie Sie eine Push-Benachrichtigung konfigurieren und an Benutzer von Android™-Mobile-Apps senden.
 feature: Push
 jira: KT-7966
@@ -36,16 +36,16 @@ level_v2:
     internal-label: Beginner
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '53'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Konfigurieren und Versenden von Push-Benachrichtigungen
 
 Erfahren Sie, wie Sie eine [!DNL push]-Benachrichtigung für Benutzer einer Android™-Mobile-App konfigurieren und senden.
 
->[!VIDEO](https://video.tv.adobe.com/v/340728?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/328154?quality=12&learn=on){transcript=true}
 
 **Vorheriger Schritt**
 

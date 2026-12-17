@@ -1,5 +1,5 @@
 ---
-title: Installieren und Einrichten der Client-Konsole von Adobe Campaign
+title: Installieren und Einrichten der Adobe Campaign-Client-Konsole
 description: Erfahren Sie, wie Sie die Client-Konsole von Adobe Campaign herunterladen und installieren, Verbindungen zu mehreren Umgebungen erstellen und verwalten und den Zugriff auf die Adobe Campaign-Client-Konsole überprüfen können.
 feature: Client Console
 jira: KT-7827
@@ -29,10 +29,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Installieren und Einrichten der Client-Konsole von Adobe Campaign
 

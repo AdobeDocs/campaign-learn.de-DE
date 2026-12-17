@@ -28,13 +28,13 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '52'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Erläuterungen zum SMPP-Protokoll und Fehlerbehebung
 
 Erfahren Sie, wie SMPP-Verbindungen hergestellt werden und wie der Datenaustausch mit dem SMPP über PDUs erfolgt. Informationen zur Fehlerbehebung bei Verbindungen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453420?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/346489?quality=12&learn=on){transcript=true}

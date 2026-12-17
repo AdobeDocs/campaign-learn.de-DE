@@ -1,5 +1,5 @@
 ---
-title: Tutorials zur Client-Konsole von Adobe Campaign v8
+title: Tutorials zu Campaign v8
 description: Adobe Campaign bietet eine Plattform zur Konzeption kanalübergreifender Kundenerlebnisse und stellt dazu eine Umgebung für die visuelle Kampagnenorchestrierung, die Echtzeit-Interaktionsverwaltung und die Cross-Channel-Ausführung bereit. Dieses Benutzerhandbuch enthält Videos und Tutorials zu den zahlreichen Funktionen der Client-Konsole von Adobe Campaign v8.
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Tutorials zur Client-Konsole von Adobe Campaign v8
 
@@ -51,7 +51,7 @@ Adobe Campaign bietet eine Plattform zur Konzeption kanalübergreifender Kundene
 Siehe
 
 >[!INFO]
-> Haben Sie Fragen? Möchten Sie Ihre Erfahrungen mitteilen oder Ihre Gedanken mit anderen austauschen? Oder haben Sie Feedback zum Lerninhalt für das Adobe-Team? Beteiligen Sie sich an der Diskussion im [Thread der Adobe Campaign-Lern-Community](https://experienceleaguecommunities.adobe.com?lang=de:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)!
+> Haben Sie Fragen? Möchten Sie Ihre Erfahrungen mitteilen oder Ihre Gedanken mit anderen austauschen? Oder haben Sie Feedback zum Lerninhalt für das Adobe-Team? Beteiligen Sie sich an der Diskussion im [Thread der Adobe Campaign-Lern-Community](https://experienceleaguecommunities.adobe.com:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)!
 > 
 > Diese Tutorials sind nicht das, was Sie suchen?
 > Sehen Sie sich die [Tutorials für die Adobe Campaign Web-Benutzeroberfläche](https://experienceleague.adobe.com/docs/campaign-web-learn/tutorials/overview.html?lang=de) an, um Informationen zur Verwendung der Campaign Web-Benutzeroberfläche zu erhalten.

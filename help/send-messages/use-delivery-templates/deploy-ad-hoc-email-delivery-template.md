@@ -25,13 +25,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '61'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Bereitstellen einer Ad-hoc-E-Mail-Versandvorlage {#deploying-delivery-templates}
 
 In diesem Video wird erläutert, wie Sie eine Ad-hoc-E-Mail-Versandvorlage bereitstellen und wie sich E-Mail-Versand und Versand-Workflow unterscheiden.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444966?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12&learn=on){transcript=true}

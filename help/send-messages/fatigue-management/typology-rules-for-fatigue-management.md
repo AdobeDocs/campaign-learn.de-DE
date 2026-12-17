@@ -1,5 +1,5 @@
 ---
-title: Verwalten Sie Ermüdung mithilfe von Typologieregeln.
+title: Ermüdungsverwaltung mithilfe von Typologieregeln
 description: Erfahren Sie, wie Sie die Ermüdungsverwaltung mithilfe von Typologieregeln implementieren.
 feature: Fatigue Management
 jira: KT-7959
@@ -28,10 +28,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '55'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Ermüdungsverwaltung mithilfe von Typologieregeln
 
@@ -39,4 +39,4 @@ Die Ermüdungsverwaltung steuert die Häufigkeit und Menge der Nachrichten, um e
 
 Erfahren Sie, wie Sie die Ermüdungsverwaltung in Adobe Campaign mithilfe von Typologieregeln implementieren.
 
->[!VIDEO](https://video.tv.adobe.com/v/3448340?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333787?quality=12&learn=on){transcript=true}

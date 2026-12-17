@@ -1,5 +1,5 @@
 ---
-title: Erstellen von mehrsprachigen Newslettern mit bedingtem Inhalt
+title: Erstellen eines mehrsprachigen Newsletters mit bedingten Inhalten
 description: Erfahren Sie, wie Sie einem Versand bedingte Inhalte hinzufügen können, beispielsweise einen mehrsprachigen Newsletter.
 feature: Personalization, Email
 jira: KT-7792
@@ -30,10 +30,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '70'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Erstellen von mehrsprachigen Newslettern mit bedingtem Inhalt
 
@@ -41,4 +41,4 @@ Durch die Konfiguration bedingter Inhalte können Sie erweiterte Personalisierun
 
 Erfahren Sie, wie Sie einem Versand bedingte Inhalte hinzufügen können, beispielsweise einen mehrsprachigen Newsletter.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446720?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12&learn=on){transcript=true}

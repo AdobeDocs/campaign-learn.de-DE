@@ -1,5 +1,5 @@
 ---
-title: Abfrage von Artikeln und Abonnementwerten von Empfängern
+title: Abfragen von Artikeln und Abonnementwerten von Empfängern
 description: Erfahren Sie, wie Sie Daten mit unterschiedlichen Zielgruppenbestimmungs- und Filterdimensionen abfragen und wie Sie mithilfe einer Schnittmenge die Ergebnisse verbinden können, um einen automatisierten Versand mit Inhalts-Digest zu erstellen.
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-8166
@@ -34,15 +34,15 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # Abfrage von Artikeln und Abonnementwerten von Empfängern
 
 Erfahren Sie, wie Sie Daten mit unterschiedlichen Zielgruppenbestimmungs- und Filterdimensionen abfragen und wie Sie mithilfe einer Schnittmenge die Ergebnisse verbinden können, um einen automatisierten Versand mit Inhalts-Digest zu erstellen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452899?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336537?quality=12&learn=on){transcript=true}
 
 Nächster Schritt: [Versand an abonnierte Empfänger](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)

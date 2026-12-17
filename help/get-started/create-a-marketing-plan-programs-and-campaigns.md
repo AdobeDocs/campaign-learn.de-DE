@@ -1,5 +1,5 @@
 ---
-title: Erstellen von Marketing-Plänen, -Programmen und -Kampagnen
+title: Marketing-Plan, -Programme und -Kampagnen erstellen
 description: Machen Sie sich mit den wichtigsten Konzepten von Adobe Campaign und damit vertraut, wie diese Sie bei der effektiven Planung, Ausführung und Messung von kanalübergreifenden Marketing-Kampagnen unterstützen.
 feature: Campaigns
 jira: KT-7830
@@ -25,14 +25,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '70'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Erstellen von Marketing-Plänen, -Programmen und -Kampagnen
 
 Erfahren Sie, wie Sie einen Marketing-Plan, ein Programm und eine Kampagne erstellen, Eigenschaften für eine Kampagne festlegen und die Planung verwenden können.
 Das Video führt Sie durch eine Übung, der Sie in Ihrer eigenen Instanz folgen können.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426473?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333810?quality=12&learn=on){transcript=true}

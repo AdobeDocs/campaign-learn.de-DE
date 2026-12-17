@@ -1,5 +1,5 @@
 ---
-title: Konfigurieren von Validierungen für Kampagnen
+title: Konfigurieren von Genehmigungen für Kampagnen
 description: Hier erfahren Sie, wie Sie mithilfe von Zielgruppen-Workflows mehrere Zielgruppen für einen Versand definieren.
 feature: Workflows, Approvals
 jira: KT-7991
@@ -31,10 +31,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '54'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # Konfigurieren von Validierungen für Kampagnen
 
@@ -42,4 +42,4 @@ Erfahren Sie, wie Sie Validierungen und Validierer auf Kampagnenebene konfigurie
 
 Validierungen sollten auf Kampagnenebene eingerichtet werden, wenn in Ihrem Kampagnen-Workflow für alle Sendungen dieselben Validierer vorgesehen sind.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446516?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338826?quality=12&learn=on){transcript=true}

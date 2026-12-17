@@ -1,5 +1,5 @@
 ---
-title: Zehn Best Practices zum Erfolg von Adobe Campaign für Marketing-Fachleute
+title: Zehn Best Practices zum Erfolg mit Adobe Campaign für Marketing-Fachleute
 description: Lernen Sie die zehn Best Practices kennen, die Nutzerinnen und Nutzer von Adobe Campaign dabei unterstützen, den digitalen Wandel des Verbraucherverhaltens zu beschleunigen und Kundinnen und Kunden ein besseres Erlebnis zu bieten.
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # Zehn Best Practices zum Erfolg von [!DNL Adobe Campaign] für Marketing-Fachleute
 
