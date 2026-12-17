@@ -1,5 +1,5 @@
 ---
-title: Ändern der Datenquelle
+title: Ändern des Daten-Source
 description: Erfahren Sie, wie Sie die Datenquelle einer Workflow-Arbeitstabelle mithilfe der Aktivität „Datenquelle ändern“ ändern können, um Daten aus verschiedenen Datenquellen wie FDA, FFDA und lokalen Datenbanken flexibel zu verwalten.
 feature: Data Management
 jira: KT-8379
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '74'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # Ändern der Datenquelle
 

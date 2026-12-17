@@ -1,5 +1,5 @@
 ---
-title: Konfigurieren eines Android™-Service und Erstellen einer Android™-Mobile-App in Campaign
+title: Konfigurieren eines Android™-Service in Campaign
 description: Erfahren Sie, wie Sie in Campaign einen Android™-Service konfigurieren und eine Android™-Mobile-App erstellen.
 feature: Push
 jira: KT-7965
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '89'
-ht-degree: 100%
+source-wordcount: '83'
+ht-degree: 92%
 ---
 # Konfigurieren eines [!DNL Android™]-Service und Erstellen einer [!DNL Android™]-Mobile-App in Campaign
 

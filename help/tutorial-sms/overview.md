@@ -1,5 +1,5 @@
 ---
-title: Technisches Tutorial – Einrichten von SMS für Adobe Campaign
+title: Einrichten von SMS für Adobe Campaign
 description: Erfahren Sie, wie Sie ein SMS-Konto für SMTP-Provider konfigurieren und die Konfiguration analysieren sowie optimieren können.
 feature: SMS
 role: Admin, Developer
@@ -22,10 +22,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '224'
-ht-degree: 100%
+source-wordcount: '222'
+ht-degree: 97%
 ---
 # Technisches Tutorial – Einrichten von SMS für Adobe Campaign
 

@@ -1,5 +1,5 @@
 ---
-title: Maximieren des E-Mail-ROI und Best Practices für die Rückgewinnung von Abonnentinnen und Abonnenten
+title: Maximieren des E-Mail-ROI und Verbesserung der Rückgewinnung von Abonnent*innen
 description: Erfahren Sie, wie Sie Ihren E-Mail-ROI maximieren können und lernen Sie Best Practices für die Rückgewinnung von Abonnentinnen und Abonnenten kennen. Lernen Sie Strategien zur Verbesserung der Interaktion mit Abonnentinnen und Abonnenten kennen und erfahren Sie mehr über den Gesamterfolg Ihrer E-Mail-Kampagnen.
 solution: Campaign
 role: User
@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
-ht-degree: 100%
+source-wordcount: '1471'
+ht-degree: 99%
 ---
 # E-Mail-ROI und Best Practices für die Rückgewinnung von Abonnentinnen und Abonnenten
 

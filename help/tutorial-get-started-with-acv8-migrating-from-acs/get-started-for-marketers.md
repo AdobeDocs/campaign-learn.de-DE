@@ -1,5 +1,5 @@
 ---
-title: Erste Schritte mit Adobe Campaign v8 für Marketing-Fachleute
+title: Erste Schritte mit Adobe Campaign v8 für Marketing-Experten
 description: Dieses Tutorial bietet Ihnen einen Überblick über die wichtigsten Funktionen von Campaign v8. Es richtet sich an Marketing-Fachleute, die von Campaign Standard zu Campaign v8 migrieren.
 role: User
 level: Beginner, Experienced
@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '2866'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # Erste Schritte für Marketing-Fachleute
 

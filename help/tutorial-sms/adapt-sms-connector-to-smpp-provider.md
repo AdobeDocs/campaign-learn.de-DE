@@ -1,5 +1,5 @@
 ---
-title: Anpassen des SMS-Connectors an den SMPP-Provider
+title: SMS-Connector an Ihren SMPP-Provider anpassen
 description: Erfahren Sie, wie Sie den SMS-Connector an Ihren SMPP-Provider anpassen. Optimieren Sie die SMS-Einstellungen für die Verarbeitung von Verbindungsbegrenzungen. Erfahren Sie, wie Sie den maximalen Durchsatz, das Versandfenster und Verschlüsselung mit TLS einrichten.
 feature: SMS
 thumbnail: 343622.jpg
@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '133'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # Anpassen des SMS-Connectors an den SMPP-Provider
 

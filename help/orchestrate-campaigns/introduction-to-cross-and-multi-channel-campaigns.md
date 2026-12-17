@@ -1,5 +1,5 @@
 ---
-title: Einführung in Multi-Channel- und Cross-Channel-Kampagnen
+title: Einführung in kanalübergreifende und kanalübergreifende Kampagnen
 description: Machen Sie sich mit dem Unterschied zwischen Multi-Channel- und Cross-Channel-Kampagnen und den Anwendungsfällen vertraut.
 feature: Workflows
 jira: KT-7796
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '44'
-ht-degree: 100%
+ht-degree: 81%
 ---
 # Einführung in Multi-Channel- und Cross-Channel-Kampagnen
 

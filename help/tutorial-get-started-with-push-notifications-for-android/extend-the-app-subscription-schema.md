@@ -1,5 +1,5 @@
 ---
-title: Erweitern des Mobile-App-Abonnementschemas zum Personalisieren von Push-Benachrichtigungen
+title: Erweitern des Mobile-App-Abonnementschemas
 description: Erfahren Sie, wie Sie das Mobile-App-Abonnementschema erweitern, um Personalisierungswerte speichern zu können, die Campaign von einer Mobile App erhält.
 feature: Push, Schema Extension
 jira: KT-7967
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '75'
-ht-degree: 100%
+source-wordcount: '71'
+ht-degree: 92%
 ---
 # Erweitern des [!UICONTROL App-Abonnementschemas] zum Personalisieren von Push-Benachrichtigungen
 

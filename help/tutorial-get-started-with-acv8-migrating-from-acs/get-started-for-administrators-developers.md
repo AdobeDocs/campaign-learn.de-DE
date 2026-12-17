@@ -1,5 +1,5 @@
 ---
-title: Erste Schritte mit Adobe Campaign v8 für Admins und Entwicklerinnen und Entwickler.
+title: Adobe Campaign v8 für Administratoren und Entwickler
 description: Dieses Tutorial bietet einen Überblick über die wichtigsten Verwaltungs- und Daten-Management-Funktionen von Campaign v8. Es richtet sich an Admins und technische Marketing-Fachleute, die von Campaign Standard zu Campaign v8 migrieren.
 role: Admin, Developer
 level: Beginner, Experienced
@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '402'
-ht-degree: 100%
+source-wordcount: '399'
+ht-degree: 98%
 ---
 # Erste Schritte für Admins und Entwicklerinnen und Entwickler
 
